@@ -119,6 +119,11 @@ namespace DesolateCoast.Content
             {
                 R2API.StageRegistration.RegisterSceneDefToNormalProgression(coastSceneDef);
             }
+            else
+            {
+                // bazaar seers pick from every scene def with a matching stage order, even if it isn't registered
+                coastSceneDef.filterOutOfBazaar = true;
+            }
             
             if (DesolateCoast.enableSimulacrum.Value && DesolateCoast.stage1Simulacrum.Value)
             {
